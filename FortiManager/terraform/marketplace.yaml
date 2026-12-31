@@ -179,13 +179,12 @@ variables:
   fortios_version:
     type: enum
     required: true
+    default: 8.0.3
     enum:
-      - 8.0.0
-      - 7.6.4
-      - 7.4.11
-      - 7.2.11
-      - 7.0.14
-      - 6.4.15
+      - 8.0.3
+      - 7.6.9
+      - 7.4.13
+      - 7.2.13
     title: FortiOS version for FortiManager-VM
     description: Choose FortiOS version for installation
 
